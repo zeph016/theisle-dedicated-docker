@@ -1,0 +1,17 @@
+services:
+  theisle:
+    image: theisle-dedicated:latest
+    container_name: theisle
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      BRANCH: evrima
+      AUTO_UPDATE: "true"
+      VALIDATE: "true"
+      SERVER_ARGS: "-Port=7777 -QueryPort=27015 -log"
+    volumes:
+      - /mnt/NAS-Storage/docker-storage/theisle/server:/server
+      - /mnt/NAS-Storage/docker-storage/theisle/config:/config
+      - /mnt/NAS-Storage/docker-storage/theisle/logs:/logs
+
+networks: {}

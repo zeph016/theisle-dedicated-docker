@@ -1,0 +1,11 @@
+server/
+logs/
+backups/
+config/
+
+*.log
+*.pid
+*.tmp
+
+.vscode/
+.idea/
